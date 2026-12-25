@@ -72,8 +72,3 @@ Email:
 - [ ] **Morning digest** — a second workflow on a Schedule Trigger reads the sheet, asks Gemini to group the last 24h into a clean digest, and sends it to email/Slack.
 - [ ] **Polish** — add error handling and record a 60-second Loom of it running (this becomes the sales asset).
 
-## How to turn it into income
-
-- **Package:** “AI inbox digest, set up on your own system” — **€150–250** setup + optional **€25/mo** to host & maintain.
-- **Who buys:** busy founders and small teams drowning in email; local SMEs that haven’t adopted AI yet.
-- **The pitch:** the 60-second Loom demo does the selling. Build one polished version, show the before/after, quote a flat fee.
